@@ -1,2 +1,2 @@
 ## Guides for future reference: 
-[Commit Walk-Through](https://github.com/Piexgear/EuroQuest/wiki/Git-Push-Pull-Request-Process)
+[Commit Walk-Through](https://github.com/Chim-Cham/Health-Care-System/wiki/Git-Push-Pull-Request-Process)
